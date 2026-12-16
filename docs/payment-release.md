@@ -14,5 +14,3 @@
 ## Risk & Escalation Policy
 
 If sandbox credentials or test merchant accounts are unavailable by Wednesday 2026-11-25 EOD, the Friday release must be flagged **At Risk** and escalated to the Engineering Manager.
-
-- Synthetic pilot verification note: Module 18B incremental sync test.
